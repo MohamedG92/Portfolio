@@ -50,6 +50,10 @@
     });
     var mail = document.getElementById('mailto');
     if (mail) mail.href = 'mailto:IraqiMohamed92@gmail.com?subject=' + encodeURIComponent(T('mailSubject'));
+    // the CV follows the language of the site
+    document.querySelectorAll('a[data-cv]').forEach(function (a) {
+      a.setAttribute('href', lang === 'fr' ? './CV-Iraqi-Houssaini-Mohamed-FR.pdf' : './CV-Iraqi-Houssaini-Mohamed.pdf');
+    });
     var bg = document.getElementById('burger');
     if (bg) bg.setAttribute('aria-label', T(bg.getAttribute('aria-expanded') === 'true' ? 'menuClose' : 'menuOpen'));
     try { localStorage.setItem('lang', lang); } catch (e) {}
