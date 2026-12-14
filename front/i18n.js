@@ -13,11 +13,11 @@ window.I18N = {
   meta: {
     en: {
       title: 'Mohamed Iraqi Houssaini — Software Engineering',
-      desc: 'Software engineering student at ESISA (Fès). Full-stack development with PHP/MySQL, Node.js, C++ and Python — deployed on an Ubuntu server I manage over SSH. Portfolio, projects and contact.'
+      desc: 'Mohamed Iraqi Houssaini — software developer from Casablanca, Morocco. Creator of EasyNotes92 (iraqimohamed92). Full-stack projects and contact.'
     },
     fr: {
       title: 'Mohamed Iraqi Houssaini — Ingénierie logicielle',
-      desc: "Étudiant en ingénierie logicielle à l'ESISA (Fès). Développement full-stack PHP/MySQL, Node.js, C++, Python — et déploiement sur serveur Ubuntu administré via SSH. Portfolio, projets et contact."
+      desc: "Mohamed Iraqi Houssaini — développeur logiciel originaire de Casablanca, Maroc. Créateur d’EasyNotes92 (iraqimohamed92). Projets et contact."
     }
   },
 
@@ -47,7 +47,7 @@ window.I18N = {
 
     eyebrow: 'Casablanca, Maroc · ESISA Fès',
     h1: 'Je construis des applications web <em>full-stack</em> et je les <mark>déploie</mark> moi-même.',
-    lede: "Étudiant en 3<sup>e</sup> année d'ingénierie logicielle. Mes projets ne s'arrêtent pas au <code>localhost</code> — ils tournent en production sur un serveur Ubuntu que j'administre à distance via SSH.",
+    lede: "Je suis <strong>Mohamed Iraqi Houssaini</strong>, développeur logiciel originaire de Casablanca, au Maroc (iraqimohamed92) — créateur d'<a href=\"https://apps.microsoft.com/detail/9NQLXZ93BSGM\" target=\"_blank\" rel=\"noopener\">EasyNotes92</a>. Mes projets ne s'arrêtent pas au <code>localhost</code> — ils tournent en production sur un serveur Ubuntu que j'administre à distance via SSH.",
     ctaProjects: 'Voir mes projets',
     ctaContact: 'Me contacter',
     glHint: 'Bougez la souris — cliquez dans le fond',
@@ -56,7 +56,7 @@ window.I18N = {
     marqueeAria: 'Technologies utilisées',
 
     h2About: 'Profil',
-    portraitAlt: 'Portrait de Mohamed Iraqi Houssaini',
+    portraitAlt: 'Mohamed Iraqi Houssaini, développeur logiciel',
     role: 'Étudiant en ingénierie logicielle',
     about1: "J'apprends l'ingénierie logicielle à l'ESISA, mais l'essentiel de ce que je sais faire vient de projets menés du premier commit jusqu'à la mise en ligne.",
     about2: "Conception de bases de données relationnelles, back-end en PHP, Python et Node.js, intégration front-end, puis configuration du serveur : installation d'Ubuntu, Apache et MySQL, gestion des accès SSH et du nom de domaine. C'est cette partie « déploiement » qui m'intéresse le plus — voir un projet devenir un service réellement accessible.",
