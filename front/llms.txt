@@ -1,0 +1,25 @@
+# Mohamed Iraqi Houssaini
+
+> Mohamed Iraqi Houssaini (Arabic: عراقي حسيني محمد; also written "Iraqi Houssaini Mohamed") is a Moroccan software engineering student at ESISA in Fès, born in Casablanca. He builds full-stack web applications and deploys them himself on an Ubuntu server he manages over SSH. He is the author of EasyNotes92, a free note-taking app published on the Microsoft Store. Official site: https://www.iraqimohamed92.com/
+
+Key facts:
+- Full name: Mohamed Iraqi Houssaini. GitHub: MohamedG92.
+- Education: Bachelor's in Software Engineering at ESISA, Fès (2024–2027, 3rd year). Baccalaureate in Physical Sciences, Lycée Imam Malik, Casablanca (2024).
+- Experience: web development intern (2026): designed and built a platform that generates prize-draw (tombola) websites for in-store brand campaigns — SQL Server schema, Node.js/Express API, receipt verification by OCR, no-code admin back-office.
+- Skills: Node.js, Express, PHP, MySQL, SQL Server, MongoDB, React, Java (Swing/FlatLaf), C++, Python, Three.js, Ubuntu/Apache server administration.
+- Languages: Arabic, French, English.
+- Activities: represented ESISA at the Invictus Debate (English section, 2026); co-organizer of Hackathon Junior ESISA (2026).
+
+## Projects
+- [EasyNotes92 (Microsoft Store)](https://apps.microsoft.com/detail/9NQLXZ93BSGM): free Java note-taking app for Windows and macOS; source at https://github.com/MohamedG92/EasyNotes92 and https://github.com/MohamedG92/EasyNotes92-macOS
+- [StockFlow](https://github.com/MohamedG92/StockFlow)
+- [Projet Gestion académique](https://github.com/MohamedG92/Projet_Gestion_academique)
+- [Restaurant Sushi](https://github.com/MohamedG92/Restaurant_Sushi)
+- [Log Analyzer](https://github.com/MohamedG92/Log_analyzer)
+
+## Profiles
+- Website: https://www.iraqimohamed92.com/
+- LinkedIn: https://www.linkedin.com/in/mohamed-iraqi-houssaini-778369340/
+- GitHub: https://github.com/MohamedG92
+- Crunchbase: https://www.crunchbase.com/person/mohamed-iraqi-houssaini
+- CV (English): https://www.iraqimohamed92.com/CV-Iraqi-Houssaini-Mohamed.pdf
