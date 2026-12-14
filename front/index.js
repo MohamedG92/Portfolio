@@ -39,7 +39,8 @@
       if (k) el.setAttribute('alt', fr && fr[k] != null ? fr[k] : el._enAlt);
     });
     document.documentElement.lang = lang;
-    var meta = I18N.meta[lang];
+    var pageKey = document.documentElement.getAttribute('data-page');   // sub-pages have their own title
+    var meta = (pageKey && I18N.pages && I18N.pages[pageKey] ? I18N.pages[pageKey] : I18N.meta)[lang];
     if (meta) {
       document.title = meta.title;
       var d = document.querySelector('meta[name="description"]');
@@ -52,7 +53,9 @@
     if (mail) mail.href = 'mailto:IraqiMohamed92@gmail.com?subject=' + encodeURIComponent(T('mailSubject'));
     // the CV follows the language of the site
     document.querySelectorAll('a[data-cv]').forEach(function (a) {
-      a.setAttribute('href', lang === 'fr' ? './CV-Iraqi-Houssaini-Mohamed-FR.pdf' : './CV-Iraqi-Houssaini-Mohamed.pdf');
+      // keep the prefix (./ on the home page, / on sub-pages)
+      a.setAttribute('href', a.getAttribute('href').replace(/CV-Iraqi-Houssaini-Mohamed(-FR)?\.pdf/,
+        lang === 'fr' ? 'CV-Iraqi-Houssaini-Mohamed-FR.pdf' : 'CV-Iraqi-Houssaini-Mohamed.pdf'));
     });
     var bg = document.getElementById('burger');
     if (bg) bg.setAttribute('aria-label', T(bg.getAttribute('aria-expanded') === 'true' ? 'menuClose' : 'menuOpen'));
@@ -211,7 +214,8 @@
 
   /* ------------------------------------------------ lien de nav actif (spy) */
   var links = Array.prototype.slice.call(document.querySelectorAll('.nav__links a'));
-  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); })
+  // sub-pages link to "/#section": nothing to spy on there
+  var secs = links.map(function (a) { var h = a.getAttribute('href'); return h.charAt(0) === '#' ? document.querySelector(h) : null; })
                   .filter(Boolean);
   if (secs.length && 'IntersectionObserver' in window) {
     var seen = new Map();

@@ -7,4 +7,18 @@
     <image:image><image:loc>https://www.iraqimohamed92.com/assets/headshot.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.iraqimohamed92.com/assets/easynotes92.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://www.iraqimohamed92.com/about/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://www.iraqimohamed92.com/assets/mohamed-iraqi-houssaini.jpg</image:loc><image:title>Mohamed Iraqi Houssaini</image:title><image:caption>Mohamed Iraqi Houssaini, software developer from Casablanca, Morocco</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://www.iraqimohamed92.com/easynotes92/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://www.iraqimohamed92.com/assets/easynotes92.jpg</image:loc><image:title>EasyNotes92 by Mohamed Iraqi Houssaini</image:title><image:caption>EasyNotes92, a free note-taking app for Windows by Mohamed Iraqi Houssaini</image:caption></image:image>
+    <image:image><image:loc>https://www.iraqimohamed92.com/assets/easynotes92-choose-format.png</image:loc><image:title>EasyNotes92: choose a note format</image:title></image:image>
+    <image:image><image:loc>https://www.iraqimohamed92.com/assets/easynotes92-code-block.png</image:loc><image:title>EasyNotes92: code block with syntax colors</image:title></image:image>
+    <image:image><image:loc>https://www.iraqimohamed92.com/assets/easynotes92-note-colors.png</image:loc><image:title>EasyNotes92: colors in ordinary notes</image:title></image:image>
+    <image:image><image:loc>https://www.iraqimohamed92.com/assets/easynotes92-search.png</image:loc><image:title>EasyNotes92: search with highlighted matches</image:title></image:image>
+  </url>
 </urlset>

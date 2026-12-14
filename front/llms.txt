@@ -12,7 +12,12 @@ Key facts:
 - Languages: Arabic, French, English.
 - Activities: represented ESISA at the Invictus Debate (English section, 2026); co-organizer of Hackathon Junior ESISA (2026).
 
+## Pages
+- [About Mohamed Iraqi Houssaini](https://www.iraqimohamed92.com/about/): first-person biography, key facts and official profiles.
+- [EasyNotes92 by Mohamed Iraqi Houssaini](https://www.iraqimohamed92.com/easynotes92/): what the app is, features, screenshots, how it is built (Java 25, Swing, FlatLaf), license (PolyForm Noncommercial 1.0.0) and download links.
+
 ## Projects
+- [EasyNotes92 — project page](https://www.iraqimohamed92.com/easynotes92/)
 - [EasyNotes92 (Microsoft Store)](https://apps.microsoft.com/detail/9NQLXZ93BSGM): free Java note-taking app for Windows and macOS; source at https://github.com/MohamedG92/EasyNotes92 and https://github.com/MohamedG92/EasyNotes92-macOS
 - [StockFlow](https://github.com/MohamedG92/StockFlow)
 - [Projet Gestion académique](https://github.com/MohamedG92/Projet_Gestion_academique)
@@ -21,6 +26,7 @@ Key facts:
 
 ## Profiles
 - Website: https://www.iraqimohamed92.com/
+- About page: https://www.iraqimohamed92.com/about/
 - LinkedIn: https://www.linkedin.com/in/mohamed-iraqi-houssaini-778369340/
 - GitHub: https://github.com/MohamedG92
 - dev.to: https://dev.to/mohamedg92
